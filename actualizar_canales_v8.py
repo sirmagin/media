@@ -285,24 +285,33 @@ def obtener_token_dinamico(retries=3):
 
   for intento in range(1, retries + 1):
     try:
-      req = urllib.request.Request(url_web, headers=HEADERS)
-      with urllib.request.urlopen(
-          req, timeout=15, context=ssl_context
-      ) as response:
-        contenido_html = response.read().decode('utf-8', errors='ignore')
-        match = re.search(
-            r'https://tecnotv\.club/([a-zA-Z0-9]{4})/listamaster\.m3u',
-            contenido_html,
-        )
+      try:
+        from curl_cffi import requests as cffi_requests
+        resp = cffi_requests.get(url_web, impersonate='chrome', timeout=15)
+        contenido_html = resp.text
+      except ImportError:
+        req = urllib.request.Request(url_web, headers=HEADERS)
+        with urllib.request.urlopen(
+            req, timeout=15, context=ssl_context
+        ) as response:
+          contenido_html = response.read().decode('utf-8', errors='ignore')
 
-        if match:
-          token = match.group(1)
-          print(f'🔑 Token extraído con éxito (Intento {intento}): {token}')
-          return token
+      match = re.search(
+          r'https://tecnotv\.club/([a-zA-Z0-9]{4})/listamaster\.m3u',
+          contenido_html,
+      )
+
+      if match:
+        token = match.group(1)
+        print(f'🔑 Token extraído con éxito (Intento {intento}): {token}')
+        return token
+      else:
+        print(f'  ⚠️ Intento {intento}: HTML recibido pero sin token (posible bloqueo WAF/Cloudflare).')
     except Exception as e:
       print(f'  ⚠️ Intento {intento}/{retries} fallido al obtener token: {e}')
-      if intento < retries:
-        time.sleep(1)
+
+    if intento < retries:
+      time.sleep(2)
 
   print('❌ No se pudo obtener el token dinámico. Usando token por defecto (a7kg).')
   return 'a7kg'
