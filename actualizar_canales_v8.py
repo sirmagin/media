@@ -280,19 +280,19 @@ def obtener_busquedas_canal(nombre_canal):
 
 
 def obtener_token_dinamico(retries=3):
-  url_js = 'https://tecnotv.club/admincode.php'
-  print(f'🔎 Obteniendo TOKEN directamente desde {url_js}...')
+  url_web = 'https://spinoff.link/listas-iptv-actualizadas-2025/'
+  print(f'🔎 Obteniendo TOKEN directamente desde {url_web}...')
 
   for intento in range(1, retries + 1):
     try:
-      req = urllib.request.Request(url_js, headers=HEADERS)
+      req = urllib.request.Request(url_web, headers=HEADERS)
       with urllib.request.urlopen(
-          req, timeout=5, context=ssl_context
+          req, timeout=15, context=ssl_context
       ) as response:
-        contenido_js = response.read().decode('utf-8', errors='ignore')
+        contenido_html = response.read().decode('utf-8', errors='ignore')
         match = re.search(
-            r'window\.(?:CARPETA|IPTV_CARPETA|ADMIN_CARPETA|CARPETA_IPTV_ADMIN)\s*=\s*["\']([a-zA-Z0-9]+)["\']',
-            contenido_js,
+            r'https://tecnotv\.club/([a-zA-Z0-9]{4})/listamaster\.m3u',
+            contenido_html,
         )
 
         if match:
@@ -304,8 +304,8 @@ def obtener_token_dinamico(retries=3):
       if intento < retries:
         time.sleep(1)
 
-  print('❌ No se pudo obtener el token dinámico. Usando token por defecto (5kvp).')
-  return '5kvp'
+  print('❌ No se pudo obtener el token dinámico. Usando token por defecto (a7kg).')
+  return 'a7kg'
 
 
 def determinar_tipo_stream(url, type_fallback=''):
@@ -459,15 +459,13 @@ if __name__ == '__main__':
       'https://spinoff.link/coleccion/lista.m3u',
       f'https://tecnotv.club/{TOKEN}/geomex.m3u',
       f'https://tecnotv.club/{TOKEN}/deportes.m3u',
-      f'https://tecnotv.club/{TOKEN}/lista.m3u',
+      f'https://tecnotv.club/{TOKEN}/listamaster.m3u',
       f'https://tecnotv.club/{TOKEN}/lista1.m3u',
       f'https://tecnotv.club/{TOKEN}/lista2.m3u',
       f'https://tecnotv.club/{TOKEN}/lista3.m3u',
       f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-      f'https://tecnotv.club/{TOKEN}/android.m3u',
-      f'https://tecnotv.club/{TOKEN}/android1.m3u',
-      f'https://tecnotv.club/{TOKEN}/android2.m3u',
-      f'https://tecnotv.club/{TOKEN}/android3.m3u',
+      f'https://tecnotv.club/{TOKEN}/lista5.m3u',
+      f'https://tecnotv.club/{TOKEN}/lista6.m3u',
       f'https://tecnotv.club/{TOKEN}/listahot.m3u',
   ]
 
@@ -493,7 +491,7 @@ if __name__ == '__main__':
       'Canal 13': ['https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'],
       'T13 Noticias': ['https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'],
       '13 Cultura': ['https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'],
-      '13c': [f'https://tecnotv.club/{TOKEN}/lista4.m3u',],
+      '13c': [],
       '13 Cocina': ['https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'],
       '13 Pop': ['https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'],
       '13 Teleseries': ['https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'],
@@ -508,159 +506,133 @@ if __name__ == '__main__':
           'https://iptv-org.github.io/iptv/languages/spa.m3u',
       ],
       'CNN Chile': [
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
           'https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u',
       ],
-      'CNN Español': [f'https://tecnotv.club/{TOKEN}/android1.m3u'],
+      'CNN Español': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
       'ESPN': [
-        f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-        f'https://tecnotv.club/{TOKEN}/android1.m3u', 
-        f'https://tecnotv.club/{TOKEN}/android2.m3u', 
-        f'https://tecnotv.club/{TOKEN}/deportes.m3u'
+        f'https://tecnotv.club/{TOKEN}/lista1.m3u',
       ],
       'ESPN 2': [
-        f'https://tecnotv.club/{TOKEN}/android1.m3u', 
-        f'https://tecnotv.club/{TOKEN}/android2.m3u', 
-        f'https://tecnotv.club/{TOKEN}/deportes.m3u'
+        f'https://tecnotv.club/{TOKEN}/lista1.m3u',
       ],
       'ESPN 3': [
-        f'https://tecnotv.club/{TOKEN}/android1.m3u', 
-        f'https://tecnotv.club/{TOKEN}/android2.m3u', 
-        f'https://tecnotv.club/{TOKEN}/deportes.m3u'
+        f'https://tecnotv.club/{TOKEN}/lista1.m3u',
       ],
       'ESPN 4': [
-        f'https://tecnotv.club/{TOKEN}/android1.m3u', 
-        f'https://tecnotv.club/{TOKEN}/android2.m3u', 
-        f'https://tecnotv.club/{TOKEN}/deportes.m3u'
+        f'https://tecnotv.club/{TOKEN}/lista1.m3u',
       ],
       'TNT Sports Premium': [
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
           f'https://tecnotv.club/{TOKEN}/deportes.m3u',
       ],
-      'AXN': [f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'Warner TV': [f'https://tecnotv.club/{TOKEN}/lista4.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'Cinecanal': [f'https://tecnotv.club/{TOKEN}/lista4.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'Star Channel': [f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
+      'AXN': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'Warner TV': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u', 
+      ],
+      'Cinecanal': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u', 
+      ],
+      'Star Channel': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
       'FX': [
-        f'https://tecnotv.club/{TOKEN}/lista.m3u',
-        f'https://tecnotv.club/{TOKEN}/android1.m3u',
-        f'https://tecnotv.club/{TOKEN}/android2.m3u'
+        f'https://tecnotv.club/{TOKEN}/lista1.m3u',
       ],
-      'Studio Universal': [f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
+      'Studio Universal': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
       'HBO': [
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista2.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android3.m3u',
-      ],
-      'HBO Family': [
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista2.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android3.m3u',
-      ],
-      'HBO +': [
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-      ],
-      'HBO Xtreme': [
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista2.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android3.m3u',
-      ],
-      'HBO 2': [
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista2.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android3.m3u',
-          'https://iptv-org.github.io/iptv/languages/spa.m3u',
-      ],
-      'HBO POP': [
           f'https://tecnotv.club/{TOKEN}/lista1.m3u',
           f'https://tecnotv.club/{TOKEN}/lista3.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android3.m3u',
       ],
-      'HBO Mundi': [
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
+      'HBO Family': [
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
+      ],
+      'HBO +': [
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
+      ],
+      'HBO Xtreme': [
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
+      ],
+      'HBO 2': [
           f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
       ],
-      'HBO Signature': [
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-      ],
+      'HBO POP': [],
+      'HBO Mundi': [],
+      'HBO Signature': [],
       'CINEMAX': [
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/android2.m3u',
+          f'https://tecnotv.club/{TOKEN}/listamaster.m3u',
       ],
-      'TNT': [f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'SPACE': [f'https://tecnotv.club/{TOKEN}/lista.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'Sony Movies': [
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
-          f'https://tecnotv.club/{TOKEN}/android2.m3u'
-      ],
-      'Sony Channel': [f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'Sony Cine': ['https://iptv-org.github.io/iptv/languages/spa.m3u'],
-      'Telemundo Internacional': [
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
-          f'https://tecnotv.club/{TOKEN}/android2.m3u'
-      ],
-      'Telemundo Noticias': [],
-      'Nat Geo': [f'https://tecnotv.club/{TOKEN}/lista.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'A&E': [f'https://tecnotv.club/{TOKEN}/lista.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'AMC': [f'https://tecnotv.club/{TOKEN}/lista.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'Discovery Channel': [
-          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
-          f'https://tecnotv.club/{TOKEN}/lista2.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-      ],
-      'History': [f'https://tecnotv.club/{TOKEN}/lista4.m3u', f'https://tecnotv.club/{TOKEN}/lista.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'History 2': [f'https://tecnotv.club/{TOKEN}/android1.m3u', f'https://tecnotv.club/{TOKEN}/android2.m3u'],
-      'Film & Arts': [
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-          'https://iptv-org.github.io/iptv/languages/spa.m3u',
-      ],
-      'Cartoon Network': [f'https://tecnotv.club/{TOKEN}/lista4.m3u', f'https://tecnotv.club/{TOKEN}/lista.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u'],
-      'Disney Channel': [f'https://tecnotv.club/{TOKEN}/android1.m3u'],
-      'Nickelodeon': [f'https://tecnotv.club/{TOKEN}/lista4.m3u', f'https://tecnotv.club/{TOKEN}/android1.m3u'],
-      'Nicktoons': ['https://iptv-org.github.io/iptv/languages/spa.m3u'],
-      'Bob Esponja': ['https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'],
-      'Venus': [
-          f'https://tecnotv.club/{TOKEN}/lista.m3u',
+      'TNT': [
           f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
+      ],
+      'SPACE': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u', 
+      ],
+      'Sony Movies': [
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
+      ],
+      'Sony Channel': [
+          f'https://tecnotv.club/{TOKEN}/lista4.m3u',
+      ],
+      'Sony Cine': [
+          'https://iptv-org.github.io/iptv/languages/spa.m3u',
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
+      ],
+      'Telemundo Internacional': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'Telemundo Noticias': [
+          f'https://tecnotv.club/{TOKEN}/listamaster.m3u',
+      ],
+      'Nat Geo': [
+          f'https://tecnotv.club/{TOKEN}/listamaster.m3u',
+      ],
+      'A&E': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'AMC': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'Discovery Channel': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'History': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'History 2': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'Film & Arts': [
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
+      ],
+      'Cartoon Network': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'Disney Channel': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'Nickelodeon': [
+          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
+      ],
+      'Nicktoons': [
+          'https://iptv-org.github.io/iptv/languages/spa.m3u'
+      ],
+      'Bob Esponja': [
+          'https://raw.githubusercontent.com/sirmagin/media/refs/heads/main/data/m3u/CL.m3u'
+      ],
+      'Venus': [
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
       ],
       'PlayBoy': [
-          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
+          f'https://tecnotv.club/{TOKEN}/lista3.m3u',
       ],
-      'Sextreme': [
-          f'https://tecnotv.club/{TOKEN}/lista1.m3u',
-          f'https://tecnotv.club/{TOKEN}/geomex.m3u',
-          f'https://tecnotv.club/{TOKEN}/android1.m3u',
-      ],
+      'Sextreme': [],
       'Asian': [f'https://tecnotv.club/{TOKEN}/listahot.m3u'],
       'Live Cams': [f'https://tecnotv.club/{TOKEN}/listahot.m3u'],
       'MILF': [f'https://tecnotv.club/{TOKEN}/listahot.m3u'],
