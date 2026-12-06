@@ -627,10 +627,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06g&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06g&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -644,10 +640,6 @@
             ],
             "logo": "https://cdn.jsdelivr.net/gh/sirmagin/media@main/img/logo/espn2.jpeg",
             "stream": [
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06l&token=tecnotv271126&f=.m3u8"
-                },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06l&token=tecnotv271126&f=.m3u8"
@@ -667,10 +659,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06e&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06e&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -684,10 +672,6 @@
             ],
             "logo": "https://cdn.jsdelivr.net/gh/sirmagin/media@main/img/logo/espn4.jpeg",
             "stream": [
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a075&token=tecnotv271126&f=.m3u8"
-                },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a075&token=tecnotv271126&f=.m3u8"
@@ -719,10 +703,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a072&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a072&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -740,10 +720,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a071&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a071&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -760,15 +736,11 @@
             "stream": [
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9iYXJpbmFzbGl2ZTEuYm9sZG1zcy5jb20vQ0lORUNBTkFML0NJTkVDQU5BTC5pc21sL0NJTkVDQU5BTC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06y&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06y&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9iYXJpbmFzbGl2ZTEuYm9sZG1zcy5jb20vQ0lORUNBTkFML0NJTkVDQU5BTC5pc21sL0NJTkVDQU5BTC5tM3U4&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -791,10 +763,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a077&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a077&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -809,10 +777,6 @@
             ],
             "logo": "https://cdn.jsdelivr.net/gh/sirmagin/media@main/img/logo/fx.jpeg",
             "stream": [
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a076&token=tecnotv271126&f=.m3u8"
-                },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a076&token=tecnotv271126&f=.m3u8"
@@ -833,10 +797,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a07a&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a07a&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -867,18 +827,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a0l2&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a0l2&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPL3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPL3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -896,10 +844,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a0l5&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a0l5&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -916,27 +860,15 @@
             "stream": [
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a0l2&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPL3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a0l2&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a0l4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a0l4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a0l2&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPL3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -954,10 +886,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a0l6&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a0l6&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -988,23 +916,11 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPMi9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPMi9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a00c&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPMi9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPMi9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vSEJPMi9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1063,10 +979,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vQ0lORU1BWC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW1pbmcub25uZXRobi5jb20vQ0lORU1BWC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1089,10 +1001,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06x&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06x&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1127,10 +1035,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a03s&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a03s&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1148,10 +1052,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?c=a04m&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?c=a04m&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1173,19 +1073,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9hLWNkbi5rbG93ZHR2LmNvbS9saXZlMS9jaW5lXzcyMHAvY2h1bmtzLm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9hLWNkbi5rbG93ZHR2LmNvbS9saXZlMS9jaW5lXzcyMHAvY2h1bmtzLm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "http://186.148.196.82:8001/play/a0a4"
                 },
                 {
                     "type": "hls",
@@ -1194,6 +1082,10 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9hLWNkbi5rbG93ZHR2LmNvbS9saXZlMS9jaW5lXzcyMHAvY2h1bmtzLm0zdTg&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "http://186.148.196.82:8001/play/a0a4"
                 }
             ]
         },
@@ -1216,10 +1108,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a05t&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a05t&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1237,10 +1125,6 @@
                     "type": "",
                     "url": "https://d3rciv7av2te5a.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/379a618e-c974-49ca-9bce-ad0a076bf4ae/5.m3u8",
                     "fixed": true
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9kM3JjaXY3YXYydGU1YS5jbG91ZGZyb250Lm5ldC92MS9tYW5pZmVzdC8zZmVjM2U1Y2FjMzlhNTJiMjEzMmY5YzY2YzgzZGFlMDQzZGMxN2Q0L3Byb2QtcGxleC8zNzlhNjE4ZS1jOTc0LTQ5Y2EtOWJjZS1hZDBhMDc2YmY0YWUvNS5tM3U4&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -1281,10 +1165,6 @@
             "stream": [
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a063&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a063&token=tecnotv271126&f=.m3u8"
                 }
             ]
@@ -1311,14 +1191,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06b&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9hbWMtYW1jZXNwYW5vbC0xLXVzLnBsZXgud3VybC50di80MzAwLm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06b&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1335,10 +1207,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06u&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06u&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1360,10 +1228,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06v&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06v&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1380,10 +1244,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a07h&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a07h&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1401,10 +1261,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a0gs&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a0gs&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1426,10 +1282,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06h&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06h&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1450,10 +1302,6 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a08g&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a08g&token=tecnotv271126&f=.m3u8"
                 }
             ]
@@ -1471,10 +1319,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?c=a06m&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?c=a06m&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1557,19 +1401,11 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1meV9mWWQzWndQRQ&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2FfY2hhdm8uZmx2&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1meV9mWWQzWndQRQ&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2FfY2hhdm8uZmx2&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1meV9mWWQzWndQRQ&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -1692,19 +1528,19 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly90aGUtcGV0LWNvbGxlY3RpdmUtaW50ZXJuYXRpb25hbC1teC5zYW1zdW5nLnd1cmwudHYvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
+                    "url": "https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8"
                 },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly90aGUtcGV0LWNvbGxlY3RpdmUtaW50ZXJuYXRpb25hbC1teC5zYW1zdW5nLnd1cmwudHYvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly90aGUtcGV0LWNvbGxlY3RpdmUtaW50ZXJuYXRpb25hbC1teC5zYW1zdW5nLnd1cmwudHYvcGxheWxpc3QubTN1OA&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -1750,15 +1586,15 @@
                 },
                 {
                     "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9iYW11c2EtbmF0dXJldGltZS1lbWVhLWVuZy1yYWt1dGVuLmFtYWdpLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
                     "url": "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9iYW11c2EtbmF0dXJldGltZS1lbWVhLWVuZy1yYWt1dGVuLmFtYWdpLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9iYW11c2EtbmF0dXJldGltZS1lbWVhLWVuZy1yYWt1dGVuLmFtYWdpLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9iYW11c2EtbmF0dXJldGltZS1lbWVhLWVuZy1yYWt1dGVuLmFtYWdpLnR2L3BsYXlsaXN0Lm0zdTg&t=7e3f04ed89f1ddeb"
                 },
                 {
                     "type": "hls",
@@ -1787,31 +1623,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -1827,7 +1639,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -1839,7 +1651,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9qdWtpbi13ZWF0aGVyc3B5LTItbXguc2Ftc3VuZy53dXJsLnR2L3BsYXlsaXN0Lm0zdTg&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -1919,47 +1731,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -1967,11 +1739,27 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMjA&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2009,55 +1797,11 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16218"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2066,6 +1810,26 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16218"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTg&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2090,31 +1854,23 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2126,23 +1882,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTM&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2163,50 +1903,6 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
                 },
                 {
@@ -2215,11 +1911,31 @@
                 },
                 {
                     "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&token=tecnotv271126&f=.m3u8"
+                    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDA&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2240,34 +1956,6 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16215"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
                 },
                 {
@@ -2276,11 +1964,11 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2288,15 +1976,19 @@
                 },
                 {
                     "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
+                    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16215"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTU&t=7e3f04ed89f1ddeb"
                 },
                 {
                     "type": "hls",
@@ -2325,11 +2017,11 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDc&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDc&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDc&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMDc&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2354,39 +2046,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "http://45.226.205.96:48000/play/a0dn/index.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2395,10 +2055,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2415,6 +2071,14 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista6.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "http://45.226.205.96:48000/play/a0dn/index.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zdHJlYW0uYWRzLm90dGVyYS50di9wbGF5bGlzdC5tM3U4P25ldHdvcmtfaWQ9MTYyMTk&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2453,7 +2117,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/cb7c3e167b746f8cccca356281f340aa8d0166d55d3980643ba05d9f71c0150b8dedf1c9e44eec397ec062812b53310d0c78ce07de6c19a08724fc0e733f070afe88b37bc7991919d581512c2eb86a5657fa1705a165137edcde1f0aae34a1365040bf473d0072c59621c90b2ed99056d2247c9bda88326222434fec051fbafd0bbcfee4595bd872a1af1c58f67e13b6c01bd6d11fbc9ed75d8c57d375a512c990f08dce438686907ea856e46544007b29c0cd7dc19858e5d89c6a6dcf287e1c723f83a09cee5e3df424293da8a586d506fb1acafb63eb2461e303c91ed135df26fb0fffb103f4f4eb8e0f196dfc94163072a6bcf0deaf6764ee35f9f899b71b759ff72b6c5ed968aa46415abedc917eeea01198a251e6de084d62b5fb289a8da2bcfca48258991adfd5f8ea59282c4d2558ed37c19660cf5bb912cae0327b322726a49927acecbf7711401ecbd704ad7971b8cb9bbcdd1b35ce6c1e28830ab0580462c9386d32f13ba3ed56038d231c8c3638c454348e45e9b92bf0d5bf8f643ea684b828957afc8a1ac0ff14a86e252b73d99d224a494042c5fd591d2270d544e7caf8dd1d786813645e9fba31153f7b717f0993ebe47fe9f6aa4b3337b19ea2fd166a7ab80bc47dd740680d2bdb17d0ad7314cf6673648ea34ed92e113f4dbed2a7afbe1b13c3066fc5996548786eb8210c256f9c9b8841f43b4441595494165e8edc6d556fe58fc0e99581219bd234ea70551d6dc1ff0052497c47235bcbde388c1ed59a13efcf911cd4b9d95b05a42cb30d15a9d5de47f1f9ce921c58def901592fbcfb13e85f61871bdd208d9257ddb35e09557c6340d08159fa10e88ace897bd47ce31f434deb7eba8eeafc833501a9c21c4146633f20765c72231bab9a8434721cc28867b70da8bb2fea2832143048d98e0524f6cb7f0e93387b20e8e0fc82a3ce0c07d92c9351cc7308b2581d24829d61b363d37d2d43d932b6c304279a4e7c2ebef06f49679cddcc/199/426x240_845520/index.m3u8"
+                    "url": "https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/playlist.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2461,55 +2125,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista4.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista5.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di90cy11cy1lMi1uMi9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvY2I3YzNlMTY3Yjc0NmY4Y2NjY2EzNTYyODFmMzQwYWE4ZDAxNjZkNTVkMzk4MDY0M2JhMDVkOWY3MWMwMTUwYjhkZWRmMWM5ZTQ0ZWVjMzk3ZWMwNjI4MTJiNTMzMTBkMGM3OGNlMDdkZTZjMTlhMDg3MjRmYzBlNzMzZjA3MGFmZTg4YjM3YmM3OTkxOTE5ZDU4MTUxMmMyZWI4NmE1NjU3ZmExNzA1YTE2NTEzN2VkY2RlMWYwYWFlMzRhMTM2NTA0MGJmNDczZDAwNzJjNTk2MjFjOTBiMmVkOTkwNTZkMjI0N2M5YmRhODgzMjYyMjI0MzRmZWMwNTFmYmFmZDBiYmNmZWU0NTk1YmQ4NzJhMWFmMWM1OGY2N2UxM2I2YzAxYmQ2ZDExZmJjOWVkNzVkOGM1N2QzNzVhNTEyYzk5MGYwOGRjZTQzODY4NjkwN2VhODU2ZTQ2NTQ0MDA3YjI5YzBjZDdkYzE5ODU4ZTVkODljNmE2ZGNmMjg3ZTFjNzIzZjgzYTA5Y2VlNWUzZGY0MjQyOTNkYThhNTg2ZDUwNmZiMWFjYWZiNjNlYjI0NjFlMzAzYzkxZWQxMzVkZjI2ZmIwZmZmYjEwM2Y0ZjRlYjhlMGYxOTZkZmM5NDE2MzA3MmE2YmNmMGRlYWY2NzY0ZWUzNWY5Zjg5OWI3MWI3NTlmZjcyYjZjNWVkOTY4YWE0NjQxNWFiZWRjOTE3ZWVlYTAxMTk4YTI1MWU2ZGUwODRkNjJiNWZiMjg5YThkYTJiY2ZjYTQ4MjU4OTkxYWRmZDVmOGVhNTkyODJjNGQyNTU4ZWQzN2MxOTY2MGNmNWJiOTEyY2FlMDMyN2IzMjI3MjZhNDk5MjdhY2VjYmY3NzExNDAxZWNiZDcwNGFkNzk3MWI4Y2I5YmJjZGQxYjM1Y2U2YzFlMjg4MzBhYjA1ODA0NjJjOTM4NmQzMmYxM2JhM2VkNTYwMzhkMjMxYzhjMzYzOGM0NTQzNDhlNDVlOWI5MmJmMGQ1YmY4ZjY0M2VhNjg0YjgyODk1N2FmYzhhMWFjMGZmMTRhODZlMjUyYjczZDk5ZDIyNGE0OTQwNDJjNWZkNTkxZDIyNzBkNTQ0ZTdjYWY4ZGQxZDc4NjgxMzY0NWU5ZmJhMzExNTNmN2I3MTdmMDk5M2ViZTQ3ZmU5ZjZhYTRiMzMzN2IxOWVhMmZkMTY2YTdhYjgwYmM0N2RkNzQwNjgwZDJiZGIxN2QwYWQ3MzE0Y2Y2NjczNjQ4ZWEzNGVkOTJlMTEzZjRkYmVkMmE3YWZiZTFiMTNjMzA2NmZjNTk5NjU0ODc4NmViODIxMGMyNTZmOWM5Yjg4NDFmNDNiNDQ0MTU5NTQ5NDE2NWU4ZWRjNmQ1NTZmZTU4ZmMwZTk5NTgxMjE5YmQyMzRlYTcwNTUxZDZkYzFmZjAwNTI0OTdjNDcyMzViY2JkZTM4OGMxZWQ1OWExM2VmY2Y5MTFjZDRiOWQ5NWIwNWE0MmNiMzBkMTVhOWQ1ZGU0N2YxZjljZTkyMWM1OGRlZjkwMTU5MmZiY2ZiMTNlODVmNjE4NzFiZGQyMDhkOTI1N2RkYjM1ZTA5NTU3YzYzNDBkMDgxNTlmYTEwZTg4YWNlODk3YmQ0N2NlMzFmNDM0ZGViN2ViYThlZWFmYzgzMzUwMWE5YzIxYzQxNDY2MzNmMjA3NjVjNzIyMzFiYWI5YTg0MzQ3MjFjYzI4ODY3YjcwZGE4YmIyZmVhMjgzMjE0MzA0OGQ5OGUwNTI0ZjZjYjdmMGU5MzM4N2IyMGU4ZTBmYzgyYTNjZTBjMDdkOTJjOTM1MWNjNzMwOGIyNTgxZDI0ODI5ZDYxYjM2M2QzN2QyZDQzZDkzMmI2YzMwNDI3OWE0ZTdjMmViZWYwNmY0OTY3OWNkZGNjLzE5OS80MjZ4MjQwXzg0NTUyMC9pbmRleC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista6.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista1.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista2.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/playlist.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista5.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di90cy11cy1lMi1uMi9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvY2I3YzNlMTY3Yjc0NmY4Y2NjY2EzNTYyODFmMzQwYWE4ZDAxNjZkNTVkMzk4MDY0M2JhMDVkOWY3MWMwMTUwYjhkZWRmMWM5ZTQ0ZWVjMzk3ZWMwNjI4MTJiNTMzMTBkMGM3OGNlMDdkZTZjMTlhMDg3MjRmYzBlNzMzZjA3MGFmZTg4YjM3YmM3OTkxOTE5ZDU4MTUxMmMyZWI4NmE1NjU3ZmExNzA1YTE2NTEzN2VkY2RlMWYwYWFlMzRhMTM2NTA0MGJmNDczZDAwNzJjNTk2MjFjOTBiMmVkOTkwNTZkMjI0N2M5YmRhODgzMjYyMjI0MzRmZWMwNTFmYmFmZDBiYmNmZWU0NTk1YmQ4NzJhMWFmMWM1OGY2N2UxM2I2YzAxYmQ2ZDExZmJjOWVkNzVkOGM1N2QzNzVhNTEyYzk5MGYwOGRjZTQzODY4NjkwN2VhODU2ZTQ2NTQ0MDA3YjI5YzBjZDdkYzE5ODU4ZTVkODljNmE2ZGNmMjg3ZTFjNzIzZjgzYTA5Y2VlNWUzZGY0MjQyOTNkYThhNTg2ZDUwNmZiMWFjYWZiNjNlYjI0NjFlMzAzYzkxZWQxMzVkZjI2ZmIwZmZmYjEwM2Y0ZjRlYjhlMGYxOTZkZmM5NDE2MzA3MmE2YmNmMGRlYWY2NzY0ZWUzNWY5Zjg5OWI3MWI3NTlmZjcyYjZjNWVkOTY4YWE0NjQxNWFiZWRjOTE3ZWVlYTAxMTk4YTI1MWU2ZGUwODRkNjJiNWZiMjg5YThkYTJiY2ZjYTQ4MjU4OTkxYWRmZDVmOGVhNTkyODJjNGQyNTU4ZWQzN2MxOTY2MGNmNWJiOTEyY2FlMDMyN2IzMjI3MjZhNDk5MjdhY2VjYmY3NzExNDAxZWNiZDcwNGFkNzk3MWI4Y2I5YmJjZGQxYjM1Y2U2YzFlMjg4MzBhYjA1ODA0NjJjOTM4NmQzMmYxM2JhM2VkNTYwMzhkMjMxYzhjMzYzOGM0NTQzNDhlNDVlOWI5MmJmMGQ1YmY4ZjY0M2VhNjg0YjgyODk1N2FmYzhhMWFjMGZmMTRhODZlMjUyYjczZDk5ZDIyNGE0OTQwNDJjNWZkNTkxZDIyNzBkNTQ0ZTdjYWY4ZGQxZDc4NjgxMzY0NWU5ZmJhMzExNTNmN2I3MTdmMDk5M2ViZTQ3ZmU5ZjZhYTRiMzMzN2IxOWVhMmZkMTY2YTdhYjgwYmM0N2RkNzQwNjgwZDJiZGIxN2QwYWQ3MzE0Y2Y2NjczNjQ4ZWEzNGVkOTJlMTEzZjRkYmVkMmE3YWZiZTFiMTNjMzA2NmZjNTk5NjU0ODc4NmViODIxMGMyNTZmOWM5Yjg4NDFmNDNiNDQ0MTU5NTQ5NDE2NWU4ZWRjNmQ1NTZmZTU4ZmMwZTk5NTgxMjE5YmQyMzRlYTcwNTUxZDZkYzFmZjAwNTI0OTdjNDcyMzViY2JkZTM4OGMxZWQ1OWExM2VmY2Y5MTFjZDRiOWQ5NWIwNWE0MmNiMzBkMTVhOWQ1ZGU0N2YxZjljZTkyMWM1OGRlZjkwMTU5MmZiY2ZiMTNlODVmNjE4NzFiZGQyMDhkOTI1N2RkYjM1ZTA5NTU3YzYzNDBkMDgxNTlmYTEwZTg4YWNlODk3YmQ0N2NlMzFmNDM0ZGViN2ViYThlZWFmYzgzMzUwMWE5YzIxYzQxNDY2MzNmMjA3NjVjNzIyMzFiYWI5YTg0MzQ3MjFjYzI4ODY3YjcwZGE4YmIyZmVhMjgzMjE0MzA0OGQ5OGUwNTI0ZjZjYjdmMGU5MzM4N2IyMGU4ZTBmYzgyYTNjZTBjMDdkOTJjOTM1MWNjNzMwOGIyNTgxZDI0ODI5ZDYxYjM2M2QzN2QyZDQzZDkzMmI2YzMwNDI3OWE0ZTdjMmViZWYwNmY0OTY3OWNkZGNjLzE5OS80MjZ4MjQwXzg0NTUyMC9pbmRleC5tM3U4&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2521,11 +2137,35 @@
                 },
                 {
                     "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/lista4.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di90cy11cy1lMi1uMi9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvY2I3YzNlMTY3Yjc0NmY4Y2NjY2EzNTYyODFmMzQwYWE4ZDAxNjZkNTVkMzk4MDY0M2JhMDVkOWY3MWMwMTUwYjhkZWRmMWM5ZTQ0ZWVjMzk3ZWMwNjI4MTJiNTMzMTBkMGM3OGNlMDdkZTZjMTlhMDg3MjRmYzBlNzMzZjA3MGFmZTg4YjM3YmM3OTkxOTE5ZDU4MTUxMmMyZWI4NmE1NjU3ZmExNzA1YTE2NTEzN2VkY2RlMWYwYWFlMzRhMTM2NTA0MGJmNDczZDAwNzJjNTk2MjFjOTBiMmVkOTkwNTZkMjI0N2M5YmRhODgzMjYyMjI0MzRmZWMwNTFmYmFmZDBiYmNmZWU0NTk1YmQ4NzJhMWFmMWM1OGY2N2UxM2I2YzAxYmQ2ZDExZmJjOWVkNzVkOGM1N2QzNzVhNTEyYzk5MGYwOGRjZTQzODY4NjkwN2VhODU2ZTQ2NTQ0MDA3YjI5YzBjZDdkYzE5ODU4ZTVkODljNmE2ZGNmMjg3ZTFjNzIzZjgzYTA5Y2VlNWUzZGY0MjQyOTNkYThhNTg2ZDUwNmZiMWFjYWZiNjNlYjI0NjFlMzAzYzkxZWQxMzVkZjI2ZmIwZmZmYjEwM2Y0ZjRlYjhlMGYxOTZkZmM5NDE2MzA3MmE2YmNmMGRlYWY2NzY0ZWUzNWY5Zjg5OWI3MWI3NTlmZjcyYjZjNWVkOTY4YWE0NjQxNWFiZWRjOTE3ZWVlYTAxMTk4YTI1MWU2ZGUwODRkNjJiNWZiMjg5YThkYTJiY2ZjYTQ4MjU4OTkxYWRmZDVmOGVhNTkyODJjNGQyNTU4ZWQzN2MxOTY2MGNmNWJiOTEyY2FlMDMyN2IzMjI3MjZhNDk5MjdhY2VjYmY3NzExNDAxZWNiZDcwNGFkNzk3MWI4Y2I5YmJjZGQxYjM1Y2U2YzFlMjg4MzBhYjA1ODA0NjJjOTM4NmQzMmYxM2JhM2VkNTYwMzhkMjMxYzhjMzYzOGM0NTQzNDhlNDVlOWI5MmJmMGQ1YmY4ZjY0M2VhNjg0YjgyODk1N2FmYzhhMWFjMGZmMTRhODZlMjUyYjczZDk5ZDIyNGE0OTQwNDJjNWZkNTkxZDIyNzBkNTQ0ZTdjYWY4ZGQxZDc4NjgxMzY0NWU5ZmJhMzExNTNmN2I3MTdmMDk5M2ViZTQ3ZmU5ZjZhYTRiMzMzN2IxOWVhMmZkMTY2YTdhYjgwYmM0N2RkNzQwNjgwZDJiZGIxN2QwYWQ3MzE0Y2Y2NjczNjQ4ZWEzNGVkOTJlMTEzZjRkYmVkMmE3YWZiZTFiMTNjMzA2NmZjNTk5NjU0ODc4NmViODIxMGMyNTZmOWM5Yjg4NDFmNDNiNDQ0MTU5NTQ5NDE2NWU4ZWRjNmQ1NTZmZTU4ZmMwZTk5NTgxMjE5YmQyMzRlYTcwNTUxZDZkYzFmZjAwNTI0OTdjNDcyMzViY2JkZTM4OGMxZWQ1OWExM2VmY2Y5MTFjZDRiOWQ5NWIwNWE0MmNiMzBkMTVhOWQ1ZGU0N2YxZjljZTkyMWM1OGRlZjkwMTU5MmZiY2ZiMTNlODVmNjE4NzFiZGQyMDhkOTI1N2RkYjM1ZTA5NTU3YzYzNDBkMDgxNTlmYTEwZTg4YWNlODk3YmQ0N2NlMzFmNDM0ZGViN2ViYThlZWFmYzgzMzUwMWE5YzIxYzQxNDY2MzNmMjA3NjVjNzIyMzFiYWI5YTg0MzQ3MjFjYzI4ODY3YjcwZGE4YmIyZmVhMjgzMjE0MzA0OGQ5OGUwNTI0ZjZjYjdmMGU5MzM4N2IyMGU4ZTBmYzgyYTNjZTBjMDdkOTJjOTM1MWNjNzMwOGIyNTgxZDI0ODI5ZDYxYjM2M2QzN2QyZDQzZDkzMmI2YzMwNDI3OWE0ZTdjMmViZWYwNmY0OTY3OWNkZGNjLzE5OS80MjZ4MjQwXzg0NTUyMC9pbmRleC5tM3U4&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/cb7c3e167b746f8cccca356281f340aa8d0166d55d3980643ba05d9f71c0150b8dedf1c9e44eec397ec062812b53310d0c78ce07de6c19a08724fc0e733f070afe88b37bc7991919d581512c2eb86a5657fa1705a165137edcde1f0aae34a1365040bf473d0072c59621c90b2ed99056d2247c9bda88326222434fec051fbafd0bbcfee4595bd872a1af1c58f67e13b6c01bd6d11fbc9ed75d8c57d375a512c990f08dce438686907ea856e46544007b29c0cd7dc19858e5d89c6a6dcf287e1c723f83a09cee5e3df424293da8a586d506fb1acafb63eb2461e303c91ed135df26fb0fffb103f4f4eb8e0f196dfc94163072a6bcf0deaf6764ee35f9f899b71b759ff72b6c5ed968aa46415abedc917eeea01198a251e6de084d62b5fb289a8da2bcfca48258991adfd5f8ea59282c4d2558ed37c19660cf5bb912cae0327b322726a49927acecbf7711401ecbd704ad7971b8cb9bbcdd1b35ce6c1e28830ab0580462c9386d32f13ba3ed56038d231c8c3638c454348e45e9b92bf0d5bf8f643ea684b828957afc8a1ac0ff14a86e252b73d99d224a494042c5fd591d2270d544e7caf8dd1d786813645e9fba31153f7b717f0993ebe47fe9f6aa4b3337b19ea2fd166a7ab80bc47dd740680d2bdb17d0ad7314cf6673648ea34ed92e113f4dbed2a7afbe1b13c3066fc5996548786eb8210c256f9c9b8841f43b4441595494165e8edc6d556fe58fc0e99581219bd234ea70551d6dc1ff0052497c47235bcbde388c1ed59a13efcf911cd4b9d95b05a42cb30d15a9d5de47f1f9ce921c58def901592fbcfb13e85f61871bdd208d9257ddb35e09557c6340d08159fa10e88ace897bd47ce31f434deb7eba8eeafc833501a9c21c4146633f20765c72231bab9a8434721cc28867b70da8bb2fea2832143048d98e0524f6cb7f0e93387b20e8e0fc82a3ce0c07d92c9351cc7308b2581d24829d61b363d37d2d43d932b6c304279a4e7c2ebef06f49679cddcc/199/426x240_845520/index.m3u8"
+                },
+                {
+                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista6.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvcGxheWxpc3QubTN1OA&t=7e3f04ed89f1ddeb"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9hbWcwMDY1OC1hbWcwMDY1OGMxMDgtY2FuZWxhdHYtaW50ZXJuYXRpb25hbC03NjY0LnBsYXlvdXRzLm5vdy5hbWFnaS50di90cy11cy1lMi1uMi9wbGF5bGlzdC9hbWcwMDY1OC1jYW5lbGFtZWRpYWZhc3QtY2FuZWxhdHZsYXRhbWFwcC1jYW5lbGF0dmludGVybmF0aW9uYWwvY2I3YzNlMTY3Yjc0NmY4Y2NjY2EzNTYyODFmMzQwYWE4ZDAxNjZkNTVkMzk4MDY0M2JhMDVkOWY3MWMwMTUwYjhkZWRmMWM5ZTQ0ZWVjMzk3ZWMwNjI4MTJiNTMzMTBkMGM3OGNlMDdkZTZjMTlhMDg3MjRmYzBlNzMzZjA3MGFmZTg4YjM3YmM3OTkxOTE5ZDU4MTUxMmMyZWI4NmE1NjU3ZmExNzA1YTE2NTEzN2VkY2RlMWYwYWFlMzRhMTM2NTA0MGJmNDczZDAwNzJjNTk2MjFjOTBiMmVkOTkwNTZkMjI0N2M5YmRhODgzMjYyMjI0MzRmZWMwNTFmYmFmZDBiYmNmZWU0NTk1YmQ4NzJhMWFmMWM1OGY2N2UxM2I2YzAxYmQ2ZDExZmJjOWVkNzVkOGM1N2QzNzVhNTEyYzk5MGYwOGRjZTQzODY4NjkwN2VhODU2ZTQ2NTQ0MDA3YjI5YzBjZDdkYzE5ODU4ZTVkODljNmE2ZGNmMjg3ZTFjNzIzZjgzYTA5Y2VlNWUzZGY0MjQyOTNkYThhNTg2ZDUwNmZiMWFjYWZiNjNlYjI0NjFlMzAzYzkxZWQxMzVkZjI2ZmIwZmZmYjEwM2Y0ZjRlYjhlMGYxOTZkZmM5NDE2MzA3MmE2YmNmMGRlYWY2NzY0ZWUzNWY5Zjg5OWI3MWI3NTlmZjcyYjZjNWVkOTY4YWE0NjQxNWFiZWRjOTE3ZWVlYTAxMTk4YTI1MWU2ZGUwODRkNjJiNWZiMjg5YThkYTJiY2ZjYTQ4MjU4OTkxYWRmZDVmOGVhNTkyODJjNGQyNTU4ZWQzN2MxOTY2MGNmNWJiOTEyY2FlMDMyN2IzMjI3MjZhNDk5MjdhY2VjYmY3NzExNDAxZWNiZDcwNGFkNzk3MWI4Y2I5YmJjZGQxYjM1Y2U2YzFlMjg4MzBhYjA1ODA0NjJjOTM4NmQzMmYxM2JhM2VkNTYwMzhkMjMxYzhjMzYzOGM0NTQzNDhlNDVlOWI5MmJmMGQ1YmY4ZjY0M2VhNjg0YjgyODk1N2FmYzhhMWFjMGZmMTRhODZlMjUyYjczZDk5ZDIyNGE0OTQwNDJjNWZkNTkxZDIyNzBkNTQ0ZTdjYWY4ZGQxZDc4NjgxMzY0NWU5ZmJhMzExNTNmN2I3MTdmMDk5M2ViZTQ3ZmU5ZjZhYTRiMzMzN2IxOWVhMmZkMTY2YTdhYjgwYmM0N2RkNzQwNjgwZDJiZGIxN2QwYWQ3MzE0Y2Y2NjczNjQ4ZWEzNGVkOTJlMTEzZjRkYmVkMmE3YWZiZTFiMTNjMzA2NmZjNTk5NjU0ODc4NmViODIxMGMyNTZmOWM5Yjg4NDFmNDNiNDQ0MTU5NTQ5NDE2NWU4ZWRjNmQ1NTZmZTU4ZmMwZTk5NTgxMjE5YmQyMzRlYTcwNTUxZDZkYzFmZjAwNTI0OTdjNDcyMzViY2JkZTM4OGMxZWQ1OWExM2VmY2Y5MTFjZDRiOWQ5NWIwNWE0MmNiMzBkMTVhOWQ1ZGU0N2YxZjljZTkyMWM1OGRlZjkwMTU5MmZiY2ZiMTNlODVmNjE4NzFiZGQyMDhkOTI1N2RkYjM1ZTA5NTU3YzYzNDBkMDgxNTlmYTEwZTg4YWNlODk3YmQ0N2NlMzFmNDM0ZGViN2ViYThlZWFmYzgzMzUwMWE5YzIxYzQxNDY2MzNmMjA3NjVjNzIyMzFiYWI5YTg0MzQ3MjFjYzI4ODY3YjcwZGE4YmIyZmVhMjgzMjE0MzA0OGQ5OGUwNTI0ZjZjYjdmMGU5MzM4N2IyMGU4ZTBmYzgyYTNjZTBjMDdkOTJjOTM1MWNjNzMwOGIyNTgxZDI0ODI5ZDYxYjM2M2QzN2QyZDQzZDkzMmI2YzMwNDI3OWE0ZTdjMmViZWYwNmY0OTY3OWNkZGNjLzE5OS80MjZ4MjQwXzg0NTUyMC9pbmRleC5tM3U4&t=7e3f04ed89f1ddeb"
                 },
                 {
                     "type": "hls",
@@ -2569,10 +2209,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX2Z1dHVyYW1hX21hbmlhXy5mbHY&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX2Z1dHVyYW1hX21hbmlhXy5mbHY&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -2615,15 +2251,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2FtdW5kb2hkLmZsdg&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2FtdW5kb2hkLmZsdg&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2631,7 +2259,11 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2FtdW5kb2hkLmZsdg&token=tecnotv271126&f=.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&t=7e3f04ed89f1ddeb"
                 },
                 {
                     "type": "hls",
@@ -2639,11 +2271,11 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
+                    "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2665,11 +2297,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2Ftb3ZpZXNoZC5mbHY&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2Ftb3ZpZXNoZC5mbHY&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2677,11 +2305,7 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2Ftb3ZpZXNoZC5mbHY&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
@@ -2689,11 +2313,15 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&t=7e3f04ed89f1ddeb"
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
+                    "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2715,14 +2343,6 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly9zdHJlYW0tY2RuLWlhZDMudmF1Z2huc29mdC5uZXQvcGxheS9saXZlX21lZ2Ffa2lkcy5mbHY&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
                 },
                 {
@@ -2731,19 +2351,23 @@
                 },
                 {
                     "type": "hls",
-                    "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
+                    "url": "https://tecnotv.club/a7kg/phpcode/listamaster.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8"
                 },
                 {
                     "type": "hls",
                     "url": "https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly91bmxpbWl0ZWQxLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&t=7e3f04ed89f1ddeb"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8"
+                },
+                {
+                    "type": "hls",
+                    "url": "https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly91bmxpbWl0ZWQyLWNsLWlzcC5kcHMubGl2ZS9tZWdhL21lZ2Euc21pbC9wbGF5bGlzdC5tM3U4&t=7e3f04ed89f1ddeb"
                 }
             ]
         },
@@ -2760,10 +2384,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a02u&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a02u&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
@@ -2780,10 +2400,6 @@
                 {
                     "type": "hls",
                     "url": "https://tecnotv.club/a7kg/phpcode/lista3.php?c=a02t&token=tecnotv271126&f=.m3u8"
-                },
-                {
-                    "type": "hls",
-                    "url": "https://tecnotv.club/npm1/phpcode/lista3.php?c=a02t&token=tecnotv271126&f=.m3u8"
                 }
             ]
         },
